@@ -1,0 +1,25 @@
+{
+  "chainId": 71,
+  "rpcUrl": "https://evmtestnet.confluxrpc.com",
+  "deployedAt": "2026-02-08T06:56:04.294Z",
+  "deployer": "0x1636050366Ef30B400AAEd48457d33Fdf7eA1243",
+  "attestor": "0x1636050366Ef30B400AAEd48457d33Fdf7eA1243",
+  "mockUsdc": "0x82eCDAc3F5d4A19Af929ce07E8EDe342Ca3b1316",
+  "tagRegistry": "0x2E92433785823B80417a67D2323232160c0B64f8",
+  "identityRegistry": "0x37fb74EFe37B9a5372F7dA43616b5Fb0EC90dAEe",
+  "zkVerifier": "0xfc14E6D4c8481511692DD11277B0e056dD3a243E",
+  "tokenAddress": "0x82eCDAc3F5d4A19Af929ce07E8EDe342Ca3b1316",
+  "tokenSymbol": "mUSDC",
+  "tokenDecimals": 6,
+  "tokenDomainName": "Mock USDC",
+  "tokenDomainVersion": "2",
+  "initialMintTo": "0x1636050366Ef30B400AAEd48457d33Fdf7eA1243",
+  "initialMintTokens": "1000",
+  "tx": {
+    "mockUsdc": "0x245412be62859aa91c3cbff5a47c5ebda74a55b643af5325fbe51f628fdd9b6e",
+    "tagRegistry": "0xdd9eadde369640ad488369d70182433e7aacfe7fbfd9c79540d45f2c457f9d56",
+    "identityRegistry": "0x4d38ce9297c5640bb757eeee66dbe41278877d560b9eeac424ad9a1071349109",
+    "zkVerifier": "0xdca2dafbe96d09d0ab66ab53b53215fd9c8bd7c4e755015912bc2257dd99f9bd",
+    "setVerifier": "0x6453e94c740a4123b6511fadc29dd8ea1bd5c9a4ff5d5d6aa9007f70f49c1ffb"
+  }
+}

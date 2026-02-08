@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "x402 Facilitator Demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "POST /verify and POST /settle for Phase 0 prototype"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{facilitator_url}}/health",
+          "host": [
+            "{{facilitator_url}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Verify",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"invoice\": {},\n  \"payment\": {}\n}"
+        },
+        "url": {
+          "raw": "{{facilitator_url}}/verify",
+          "host": [
+            "{{facilitator_url}}"
+          ],
+          "path": [
+            "verify"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Settle",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"invoice\": {},\n  \"payment\": {}\n}"
+        },
+        "url": {
+          "raw": "{{facilitator_url}}/settle",
+          "host": [
+            "{{facilitator_url}}"
+          ],
+          "path": [
+            "settle"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "facilitator_url",
+      "value": "http://127.0.0.1:8081"
+    }
+  ]
+}
